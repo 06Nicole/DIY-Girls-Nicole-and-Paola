@@ -92,7 +92,7 @@
     /* ----- Backgrounds & text ----- */
     --background: #a8d8ef;      /* The color behind the whole page (dark navy). */
     --surface: #732b5f89;         /* The color of the big cards: the chat box. */
-    --surface-2: #413f52;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
+    --surface-2: #3f3f52;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
     --text-primary: #f2f1ff;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #a7abdb;  /* Softer text color (light lavender) for labels and small notes. */
 
